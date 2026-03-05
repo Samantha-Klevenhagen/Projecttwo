@@ -4,6 +4,27 @@
   padding: 0;
 }
 
+.navbar-custom {
+  background-color: #4f86a3;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: #f7fafc; /* light text for contrast */
+}
+
+/* Match buttons to navbar color */
+.btn-navbar {
+  background-color: #4f86a3;
+  color: #f7fafc; /* light text */
+  border: none;   /* optional: removes default border */
+}
+
+.btn-navbar:hover {
+  background-color: #3a6b89; /* slightly darker on hover */
+  color: #f7fafc;
+}
+
 body {
   font-family: 'Georgia', 'Times New Roman', serif; 
   background:linear-gradient(to bottom, #f7fafc, #f2ede6);
