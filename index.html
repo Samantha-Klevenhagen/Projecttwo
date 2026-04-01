@@ -1,202 +1,232 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Samantha's Room Organizer">
-    <meta name="author" content="Samantha Klevenhagen">
-    <title>Roome Organizer</title>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Samantha's Room Organizer">
+  <meta name="author" content="Samantha Klevenhagen">
+  <title>Serendipity Designs</title>
 
-   <!-- Bootstrap v5.3.8 -->
-   <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-   <!-- END LOADING BOOTSTRAP CSS -->
-    
-   <!-- Custom styles - add your own CSS to this stylesheet -->
-    <link href="style.css" rel="stylesheet">
-  </head>
-  <body>
-    
-<!-- NAVBAR -->
-  <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #4f86a3;">
-    <div class="container">
-     <a class="navbar-brand" href="#">Room Organizer</a>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="serendipity-designs.css">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+
+   <!--
+AI Use Disclosure:
+Tool(s): ChatGPT (free version)
+Purpose: Helped explain the how to simplify my some of the html and the orgainze my css better.
+Human Role: I keep adding to my css page and it was a hotmess so I used to to help me organize it better same with some of the html.
+-->
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#hero">
+    <img src="butterfly0.png" alt="Serendipity Designs Logo">
+    Serendipity Designs
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">What We Do</a></li>
+        <li class="nav-item"><a class="nav-link" href="#process">How It Works</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
   </div>
 </nav>
 
-      <!-- HEADER -->
-      <div class="container my-5">
-       <div class="row mb-4">
-        <div class="col text-center">
-          <h1 class="display-5">Room Organizer</h1>
-          <p class="lead">
-            A simple planning tool for people living in small or shared spaces.
-            This app is designed to help students, renters, and young adults think through
-            how their room can support their daily life — not just fit furniture.         
-             </p>
-        </div>
-      </div>
-    </div>
+<!-- Hero -->
+<section class="hero position-relative d-flex align-items-center text-white text-center text-lg-start" id="hero">
+  <img src="about.png" class="position-absolute w-100 h-100 object-fit-cover" alt="Warm luxurious interior">
+  <div class="position-absolute w-100 h-100 bg-dark opacity-50"></div>
+  <div class="container position-relative">
+    <h1 class="display-3 fw-semibold">SERENDIPITY<br>DESIGNS</h1>
+    <p class="lead mt-3">At Serendipity, we turn overlooked rooms and properties into statement interiors that feel discovered, not forced. From stylish short-let makeovers to full home refurbishments and investment redesigns, our work balances function, mood, and personality to elevate both living and value.</p>
+  </div>
+</section>
 
-
-      <!-- ROOM PROFILE + FURNITURE (2 columns) -->
-      <div class="row g-4">
-        <!-- ROOM PROFILE -->
-        <div class="col-md-6">
-          <div class="card shadow-sm">
-            <div class="card-body">
-              <h2 class="card-title h4">Room Profile</h2>
-              <p class="card-text">
-              Start by describing the physical limits of your room. Many people struggle with layouts because they underestimate how quickly furniture fills a small space.
-              This section helps you think about your room as a container with real boundaries.
-            </p>
-              <form>
-                <div class="mb-3">
-                  <input type="number" class="form-control" placeholder="Room length (feet)">
-                </div>
-                <div class="mb-3">
-                  <input type="number" class="form-control" placeholder="Room width (feet)">
-                </div>
-                <div class="mb-3">
-                  <select class="form-select">
-                    <option selected>Select room type</option>
-                    <option>Dorm room</option>
-                    <option>Small bedroom</option>
-                    <option>Studio apartment</option>
-                    <option>Large bedroom</option>
-                  </select>
-                </div>
-                 <button type="submit" class="btn btn-navbar">Save Room Info</button>          
-              </form>
-            </div>
-          </div>
-        </div>
-
-        <!-- FURNITURE INVENTORY -->
-        <div class="col-md-6">
-          <div class="card shadow-sm">
-            <div class="card-body">
-              <h2 class="card-title h4">Furniture Inventory</h2>
-              <p class="card-text">People often buy furniture before thinking about how it fits with what they already own. Listing your furniture helps prevent overcrowding and unnecessary purchases.
-              </p>
-              <form>
-                <div class="mb-3">
-                  <input type="text" class="form-control" placeholder="Furniture item">
-                </div>
-                <div class="mb-3">
-                  <input type="text" class="form-control" placeholder="Approximate size (L × W)">
-                </div>
-                <div class="form-check mb-3">
-                  <input class="form-check-input" type="checkbox" id="ownedItem">
-                  <label class="form-check-label" for="ownedItem">
-                    I already own this item
-                  </label>
-                </div>
-                 <button type="submit" class="btn btn-navbar">Add Item</button>          
-              </form>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- STYLE & USE PREFERENCES -->
-      <div class="row mt-4">
-        <div class="col">
-          <div class="card shadow-sm">
-            <div class="card-body">
-              <h2 class="card-title h4">Style & Use Preferences</h2>
-              <form>
-                <div class="form-check">
-                  <input class="form-check-input" type="radio" name="priority" id="storage">
-                  <label class="form-check-label" for="storage">Storage and organization</label>
-                </div>
-                <div class="form-check">
-                  <input class="form-check-input" type="radio" name="priority" id="study">
-                  <label class="form-check-label" for="study">Study or work space</label>
-                </div>
-                <div class="form-check mb-3">
-                  <input class="form-check-input" type="radio" name="priority" id="relax">
-                  <label class="form-check-label" for="relax">Relaxing or hangout area</label>
-                </div>
-                 <button type="submit" class="btn btn-navbar">Save Preference</button>          
-              </form>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- LAYOUT SUGGESTIONS -->
-      <div class="row mt-4">
-        <div class="col">
-          <div class="card shadow-sm"> 
-
-            <div class="text-center mt-3">
-              <img src="https://okl.scene7.com/is/image/OKL/022517%5FRooms%5F5?wid=1066&op_sharpen=1"
-              class="img-fluid rounded shadow"
-              style="max-width: 50%;"
-              alt="Small space layout example">
-            <div class="card-body">
-              <h2 class="card-title h4">Layout Suggestions</h2>
-              <p class="card-text">Suggested layouts based on your room size and priorities.</p>
-              <a href="#" class="btn btn-navbar">View Suggestions</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- SHOPPING LIST -->
-<div class="row mt-4">
-  <div class="col">
-    <div class="card shadow-sm">
-      <div class="card-body">
-        <h2 class="card-title h4">Shopping List</h2>
-        <p class="card-text">
-          This section highlights missing or helpful items, such as compact storage, multi-use furniture, 
-          or alternatives to oversized pieces. The goal is to support mindful purchasing instead of impulse buying.
+<!-- About -->
+<section class="about py-5" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <p class="text-uppercase text-muted small mb-2">Our Story</p>
+        <h2 class="mb-3">About Us</h2>
+        <p>Our work is rooted in a deep appreciation for balance, simplicity, and intentional living. Rather than chasing fleeting trends, we focus on creating spaces with quiet character—environments that feel effortless, thoughtfully structured, and naturally inviting. Every project begins with conversation and curiosity. We take the time to understand what truly matters to you: the rhythms of your day, the atmosphere you want to experience, and the story you want your space to tell. 
         </p>
-          <a href="#" class="btn btn-navbar">View Suggestions</a>
+
+        <p>With that foundation, Serendipity Designs brings your vision to life—blending clarity, purpose, and artistry to create interiors that feel both meaningful and enduring.</p>
+      </div>
+      <div class="col-lg-6">
+        <img src="details.png" class="img-fluid rounded" alt="Curated interior vignette">
       </div>
     </div>
   </div>
-</div>
+</section>
 
-<!-- 3D MODEL / VISUAL PREVIEW -->
-<div class="row mt-4 mb-5">
-  <div class="col">
-    <div class="card shadow-sm">
-      <div class="card-body text-center">
-        <h2 class="card-title h4">3D Model / Visual Preview</h2>
-        <p class="card-text">
-          A simple visual representation helps users understand scale and spacing in a way numbers alone cannot.
-          This reduces anxiety and increases confidence before rearranging or purchasing furniture.
-        </p>
-        <p class="card-text">
-          For examples and inspiration, explore 
-          <a href="https://www.roomandboard.com/ideas-advice/get-inspired/small-space-inspiration" target="_blank">
-            Room & Board Small-space Layouts
-          </a>.
-        </p>
+<!-- Services -->
+<section class="services py-5" id="services">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="text-uppercase text-muted small mb-2">Our Services</p>
+      <h2 class="mb-3">What We Do</h2>
+      <p class="text-muted">Elevating spaces through comprehensive design services tailored to your needs.</p>
+    </div>
+    <div class="row g-4">
+      <!-- Card Template -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4">
+          <div class="text-muted mb-2">01</div>
+          <h3 class="h5">Colour Palettes & Concept Boards</h3>
+          <p class="text-muted">Beautifully curated moodboards that capture your style and vision, inspiring every design decision.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4">
+          <div class="text-muted mb-2">02</div>
+          <h3 class="h5">Digital Room Mockups</h3>
+          <p class="text-muted">See your future space before installation. Digital renderings give clarity and confidence.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4">
+          <div class="text-muted mb-2">03</div>
+          <h3 class="h5">Smart Space Planning</h3>
+          <p class="text-muted">Optimize layouts for flow and function. Rooms that work beautifully in real life.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4">
+          <div class="text-muted mb-2">04</div>
+          <h3 class="h5">Kitchen & Bath Design</h3>
+          <p class="text-muted">Guidance on materials, layouts, fixtures, and suppliers for timeless functional spaces.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4">
+          <div class="text-muted mb-2">05</div>
+          <h3 class="h5">Materials & Finishes Consultation</h3>
+          <p class="text-muted">Recommendations for flooring, wall finishes, textiles, and furniture to match lifestyle and longevity.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm p-4">
+          <div class="text-muted mb-2">06</div>
+          <h3 class="h5">Style with Heart</h3>
+          <p class="text-muted">Blend creativity, warmth, and personal detail to make interiors welcoming and expressive.</p>
+        </div>
       </div>
     </div>
   </div>
-</div>
+</section>
 
-      <!-- FOOTER -->
-      <div class="row mt-5">
-        <div class="col text-center">
-          <p class="text-muted small">
-            Project 3 – Bootstrap Version<br>
-            Created by Samantha Klevenhagen
-          </p>
+<!-- Process -->
+<section class="process py-5" id="process">
+  <div class="container">
+    <div class="row g-5">
+      <!-- Left Sticky Content -->
+      <div class="col-lg-5 position-lg-sticky top-0">
+        <p class="text-uppercase text-muted small mb-2">The Journey</p>
+        <h2 class="mb-3">How We Bring Your Space To Life</h2>
+        <p class="text-muted">A meticulous, step-by-step approach ensuring your vision is realized with intention and care at every phase of the design journey.</p>
+        <img src="colors.png" class="img-fluid rounded mt-4" alt="Material swatches and design details">
+      </div>
+      <!-- Steps -->
+      <div class="col-lg-7">
+        <div class="d-flex mb-4">
+          <div class="me-3 text-center"><div class="fw-semibold">1</div></div>
+          <div><h3 class="h5">Initial Vision Chat</h3><p class="text-muted mb-0">Connect, explore goals, understand the mood, and discuss lifestyle and function.</p></div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="me-3 text-center"><div class="fw-semibold">2</div></div>
+          <div><h3 class="h5">Style Direction Board</h3><p class="text-muted mb-0">Translate preferences into a customized mood board capturing colors, textures, and overall emotion.</p></div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="me-3 text-center"><div class="fw-semibold">3</div></div>
+          <div><h3 class="h5">Concept Visualizations</h3><p class="text-muted mb-0">3D visuals that bring your space alive for decision-making clarity.</p></div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="me-3 text-center"><div class="fw-semibold">4</div></div>
+          <div><h3 class="h5">Detailed Design Plans</h3><p class="text-muted mb-0">Layouts, measurements, and materials guide every step with organization and alignment.</p></div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="me-3 text-center"><div class="fw-semibold">5</div></div>
+          <div><h3 class="h5">Curated Shopping Guide</h3><p class="text-muted mb-0">Personalized shopping list with furniture, décor, and lighting chosen with intention.</p></div>
+        </div>
+        <div class="d-flex mb-4">
+          <div class="me-3 text-center"><div class="fw-semibold">6</div></div>
+          <div><h3 class="h5">Build & Renovation Support</h3><p class="text-muted mb-0">Guidance and oversight for contractors ensuring your vision stays protected.</p></div>
+        </div>
+        <div class="d-flex">
+          <div class="me-3 text-center"><div class="fw-semibold">7</div></div>
+          <div><h3 class="h5">Final Styling & Reveal</h3><p class="text-muted mb-0">Placing each piece and completing the look so the space feels cohesive and elevated.</p></div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
 
+<!-- Why Choose Section -->
+<section id="why-choose">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="text-center mb-5">
+      <p class="text-uppercase text-muted small mb-2">Why Choose Serendipity Designs?</p>
+      <h2 class="mb-3">Choosing the Right Designer</h2>
+      <p class="text-muted mb-4">
+        Choosing the right designer should feel like choosing someone who genuinely understands your goals. We combine a practical mindset with a clear eye for style, making the design process grounded, organized, and enjoyable from start to finish.  
+        <br>
+        We take care of the details so you can enjoy the process — and the results.
+      </p>
+      <a href="contact.html" class="btn btn-dark btn-lg">Contact Us Today</a>
+      <p class="mt-5 text-muted">Here’s what makes the experience different:</p>
     </div>
 
+    <!-- Highlights -->
+    <div class="row text-center g-4 mt-5">
+      <div class="col-md-4">
+        <div class="p-4 border rounded bg-white h-100">
+          <div class="display-6 text-muted mb-2">01</div>
+          <h3 class="h5 mb-2">Clear, Confident Direction</h3>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 border rounded bg-white h-100">
+          <div class="display-6 text-muted mb-2">02</div>
+          <h3 class="h5 mb-2">Solutions Designed for Real Life</h3>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 border rounded bg-white h-100">
+          <div class="display-6 text-muted mb-2">03</div>
+          <h3 class="h5 mb-2">A Collaborative, No-Pressure Experience</h3>
+        </div>
+      </div>
+    </div>
 
-<!-- LOAD BOOTSTRAP JAVASCRIPT - DO NOT DELETE -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-<!-- END LOADING BOOTSTRAP JAVASCRIPT -->
-      
-  </body>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 border-top">
+  <div class="container text-center text-muted">
+    <p class="mb-1">© 2026 Serendipity Designs. Student Project.</p>
+    <p class="mb-0">Site By Samantha Klevenhagen</p>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>
